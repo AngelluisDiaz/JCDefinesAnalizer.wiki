@@ -1,0 +1,3 @@
+*JCDefinesAnalizer*
+
+JCDefinesAnalizer makes the testing easier.
